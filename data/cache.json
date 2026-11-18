@@ -142,7 +142,7 @@
     }
   },
   "ComicSparks/pikapika": {
-    "asset_id": 753955116,
+    "asset_id": 763932707,
     "app": {
       "name": "Pikapika",
       "bundleIdentifier": "opensource.pikapika",
@@ -151,6 +151,15 @@
       "localizedDescription": "来自 https://github.com/ComicSparks/pikapika 的 IPA。安装前请核实项目来源和签名。",
       "iconURL": "https://raw.githubusercontent.com/ComicSparks/pikapika/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "versions": [
+        {
+          "version": "1.8.27",
+          "buildVersion": "50",
+          "date": "2026-11-18",
+          "localizedDescription": "v1.8.26\n",
+          "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.27/pikapika-v1.8.27-ios_nosign-flutter_3.38.4.ipa",
+          "size": 19229259,
+          "minOSVersion": "13.0"
+        },
         {
           "version": "1.8.26",
           "buildVersion": "49",
@@ -185,15 +194,6 @@
           "localizedDescription": "v1.8.23",
           "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.23/pikapika-v1.8.23-ios_nosign-flutter_3.13.9.ipa",
           "size": 17919180,
-          "minOSVersion": "12.0"
-        },
-        {
-          "version": "1.8.22",
-          "buildVersion": "46",
-          "date": "2026-10-28",
-          "localizedDescription": "v1.8.22",
-          "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.22/pikapika-v1.8.22-ios_nosign-flutter_3.13.9.ipa",
-          "size": 17910050,
           "minOSVersion": "12.0"
         }
       ],

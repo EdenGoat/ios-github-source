@@ -1,14 +1,24 @@
 {
   "lemonteaau/PiliPlus": {
-    "asset_id": 928253902,
+    "asset_id": 947308788,
     "app": {
       "name": "PiliPlus",
       "bundleIdentifier": "com.lemontea.piliplus",
       "developerName": "lemonteaau",
-      "subtitle": "最新版本：2.2.1-fork.5926",
+      "subtitle": "最新版本：2.2.2-pre-fork.5960",
       "localizedDescription": "来自 https://github.com/lemonteaau/PiliPlus 的 IPA。安装前请核实项目来源和签名。",
       "iconURL": "https://raw.githubusercontent.com/lemonteaau/PiliPlus/main/assets/images/logo/logo.png",
       "versions": [
+        {
+          "version": "2.2.2",
+          "buildVersion": "5960",
+          "date": "2026-12-26",
+          "localizedDescription": "GitHub 发布版本：2.2.2-pre-fork.5960\n\n## 本版修改\n\n本版没有自己的修改，只同步了上游代码。\n\n## 上游 2.2.2-pre 更新内容\n\n支持离线听音频\n支持只缓存视频音频\n支持自动刷新账号 Token\n合集列表支持缓存所有分 P\n媒体通知添加切换上/下一个按钮\n支持极验v4登录验证 [#3766](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3766)（a2722） \n支持复制直播弹幕/SC 文本 [#3729](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3729)（SummerRay160）\n其他\n\n修复 bug\n修复 [#3611](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3611) [#3675](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3675)\n修复视频 CDN 链接\n修复 [#3608](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3608)（milk2715093695）\n修复 HTTP/2 [#3712](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3712)（wulian-blink）\nLinux 去掉最小窗口限制 [#3579](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3579)（AoiAihana）\n修复 macOS 窗口问题 [#3672](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3672)（milk2715093695）\n\n---\n\n本次构建：安卓 APK、未签名 iOS IPA、Windows、Linux；构建失败、未包含：macOS\n\n[上游提交](https://github.com/bggRGjQaUbCoE/PiliPlus/commit/531510cc81f678e9b9344e2b81d0346d12b6a8fa) · [上游发布页](https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.2-pre) · [本版源码](https://github.com/lemonteaau/PiliPlus/commit/eb20747f26271b1798cf8d2cbbebb1ca4eb87b1c)\n",
+          "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.2-pre-fork.5960/PiliPlus-custom-ios-unsigned.ipa",
+          "size": 25241898,
+          "minOSVersion": "15.0",
+          "marketingVersion": "2.2.2-pre-fork.5960"
+        },
         {
           "version": "2.2.1",
           "buildVersion": "5926",
@@ -48,16 +58,6 @@
           "size": 25109932,
           "minOSVersion": "15.0",
           "marketingVersion": "2.2.1-fork.5875"
-        },
-        {
-          "version": "2.2.1",
-          "buildVersion": "5872",
-          "date": "2026-11-29",
-          "localizedDescription": "GitHub 发布版本：2.2.1-fork.5872\n\n基于上游 PiliPlus 2.2.1 的个人修改版。\n\n## 本版修改\n\n- 修复 iOS 上暂停一段时间（比如锁屏后）再继续播放时，画面卡住，甚至自动切到下一个视频的问题。原因是 iOS 挂起应用时会收回线程撕裂者本地代理的端口，现在恢复播放前会先检查并重新接上。\n- 播放意外中断时，不再当成“播放完成”去自动连播，而是在中断的位置重新加载，届时会提示“播放中断，正在重新加载”。\n- 更新提示新增“跳过此版本”按钮：跳过后，在上游发布更新的版本之前不再自动弹出更新提示；手动检查更新时照常显示。\n\n## 上游 2.2.1 更新内容\n\n支持管理粉丝勋章\n支持进入直播间自动佩戴对应粉丝牌，默认关\n动态支持查看全文 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3420#issuecomment-6716986635\n支持更新已缓存视频的合集信息\n支持缓存/更新视频字幕、分段信息、音量均衡信息\n支持桌面端推荐 [#3463](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3463)（liaolon）\n直播画中画、媒体通知添加刷新、弹幕显示按钮\n直播支持上报心跳、观看直播增加亲密度 [#2073](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/2073)\n楼中楼评论支持线程式显示、保存评论链 [#3351](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3351)（My-Responsitories）\n\n修复 bug\n修复音视频音频焦点问题 [#2702](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/2702)\n修复部分视频评论显示不全 [#3504](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3504)\n修复私信失效卡片显示 [#3481](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3481)（HChaZZY）\n修复动态详情页刷新指示器 [#3477](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3477)（PYH0809）\n修复 iOS 登录验证码验证 [#3484](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3484)（ngbyspy）\n修复 iOS 直播全屏底部边距 [#3499](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3499)（freejool）\n修复 [#3553](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3553)（Tobiichi-Origuchi）\n修复乐播旧控制地址导致的投屏失败 [#3507](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3507)（TG-Twilight）\n修复 niri 退出画中画导致鼠标操作异常 [#3471](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3471)（Tobiichi-Origuchi）\n修复播放器音量超过 100% 后的削波失真 [#3448](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3448)（No-World、My-Responsitories）\n\n---\n\n本次构建：安卓 APK、未签名 iOS IPA、Windows、macOS、Linux\n\n[上游提交](https://github.com/bggRGjQaUbCoE/PiliPlus/commit/217fb54f51f6764176319bbdedab2a7522d75401) · [上游发布页](https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.1) · [本版源码](https://github.com/lemonteaau/PiliPlus/commit/6d0b66e227a489048e66d2bbd663301cc0f78e05)\n",
-          "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.1-fork.5872/PiliPlus-custom-ios-unsigned.ipa",
-          "size": 25139164,
-          "minOSVersion": "15.0",
-          "marketingVersion": "2.2.1-fork.5872"
         }
       ],
       "appPermissions": {

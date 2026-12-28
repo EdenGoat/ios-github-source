@@ -1,14 +1,24 @@
 {
   "lemonteaau/PiliPlus": {
-    "asset_id": 947308788,
+    "asset_id": 955296988,
     "app": {
       "name": "PiliPlus",
       "bundleIdentifier": "com.lemontea.piliplus",
       "developerName": "lemonteaau",
-      "subtitle": "最新版本：2.2.2-pre-fork.5960",
+      "subtitle": "最新版本：2.2.2-pre2-fork.5972",
       "localizedDescription": "来自 https://github.com/lemonteaau/PiliPlus 的 IPA。安装前请核实项目来源和签名。",
       "iconURL": "https://raw.githubusercontent.com/lemonteaau/PiliPlus/main/assets/images/logo/logo.png",
       "versions": [
+        {
+          "version": "2.2.2",
+          "buildVersion": "5972",
+          "date": "2026-12-28",
+          "localizedDescription": "GitHub 发布版本：2.2.2-pre2-fork.5972\n\n## 本版修改\n\n本版没有自己的修改，只同步了上游代码。\n\n## 上游 2.2.2-pre2 更新内容\n\n修复 [#3796](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3796) [#3824](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3824)\n修复 [#3801](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3801)（prolet1966）\n修复 [#3792](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3792)（ShionjiArt）\n修复 [#3773](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3773)（xiaquwan1001）\n\n直播支持长按点赞点亮灯牌 [#3776](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3776) co-by Rim-World\n\n---\n\n本次构建：安卓 APK、未签名 iOS IPA、Windows、Linux、macOS\n\n[上游提交](https://github.com/bggRGjQaUbCoE/PiliPlus/commit/20f6f0228e3987da925af98dfc6320b84dbaf02f) · [上游发布页](https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.2-pre2) · [本版源码](https://github.com/lemonteaau/PiliPlus/commit/50c038e3800fa334ef42004b7930b63e4b74121c)\n\n其中 macOS 是在本机打包后上传的。\n",
+          "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.2-pre2-fork.5972/PiliPlus-custom-ios-unsigned.ipa",
+          "size": 25244707,
+          "minOSVersion": "15.0",
+          "marketingVersion": "2.2.2-pre2-fork.5972"
+        },
         {
           "version": "2.2.2",
           "buildVersion": "5960",
@@ -48,16 +58,6 @@
           "size": 25208327,
           "minOSVersion": "15.0",
           "marketingVersion": "2.2.1-fork.5907"
-        },
-        {
-          "version": "2.2.1",
-          "buildVersion": "5875",
-          "date": "2026-12-07",
-          "localizedDescription": "GitHub 发布版本：2.2.1-fork.5875\n\n基于上游 PiliPlus 2.2.1 的个人修改版。\n\n## 本版修改\n\n- 空降助手的默认服务器换成社区接手的 `https://bsb.prts.cc`（原来的 bsbsb.top 已经关停）。没改过服务器地址的用户升级后自动用上新服务器；手动填过旧地址的也会自动改过来。这台服务器由 BilibiliSponsorBlock 社区维护，与本 fork 无关；新视频的标注还不多，要靠大家提交。\n- 空降助手的服务器地址末尾多写了 `/` 也能正常连接。\n- 空降助手用的是社区服务器时，主域名连不上会自动换到备用域名 `bsb.mugendaimewtype.com`（同一台服务器），不用手动改地址；自己填了其他服务器的不受影响。\n\n## 上游 2.2.1 更新内容\n\n支持管理粉丝勋章\n支持进入直播间自动佩戴对应粉丝牌，默认关\n动态支持查看全文 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3420#issuecomment-6716986635\n支持更新已缓存视频的合集信息\n支持缓存/更新视频字幕、分段信息、音量均衡信息\n支持桌面端推荐 [#3463](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3463)（liaolon）\n直播画中画、媒体通知添加刷新、弹幕显示按钮\n直播支持上报心跳、观看直播增加亲密度 [#2073](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/2073)\n楼中楼评论支持线程式显示、保存评论链 [#3351](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3351)（My-Responsitories）\n\n修复 bug\n修复音视频音频焦点问题 [#2702](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/2702)\n修复部分视频评论显示不全 [#3504](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3504)\n修复私信失效卡片显示 [#3481](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3481)（HChaZZY）\n修复动态详情页刷新指示器 [#3477](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3477)（PYH0809）\n修复 iOS 登录验证码验证 [#3484](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3484)（ngbyspy）\n修复 iOS 直播全屏底部边距 [#3499](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3499)（freejool）\n修复 [#3553](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3553)（Tobiichi-Origuchi）\n修复乐播旧控制地址导致的投屏失败 [#3507](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3507)（TG-Twilight）\n修复 niri 退出画中画导致鼠标操作异常 [#3471](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3471)（Tobiichi-Origuchi）\n修复播放器音量超过 100% 后的削波失真 [#3448](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3448)（No-World、My-Responsitories）\n\n---\n\n本次构建：安卓 APK、未签名 iOS IPA、Windows、macOS、Linux\n\n（GitHub 的 macOS 构建机这次一直排不上队，iOS IPA 和 macOS DMG 是在本地按同样的步骤编译的，同样未签名。）\n\n[上游提交](https://github.com/bggRGjQaUbCoE/PiliPlus/commit/217fb54f51f6764176319bbdedab2a7522d75401) · [上游发布页](https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.1) · [本版源码](https://github.com/lemonteaau/PiliPlus/commit/6ec5bcf7c7a6e9f1e7f2f91d55133e5a85f7581b)\n",
-          "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.1-fork.5875/PiliPlus-custom-ios-unsigned.ipa",
-          "size": 25109932,
-          "minOSVersion": "15.0",
-          "marketingVersion": "2.2.1-fork.5875"
         }
       ],
       "appPermissions": {

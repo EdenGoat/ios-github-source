@@ -1,4 +1,36 @@
 {
+  "lemonteaau/PiliPlus": {
+    "asset_id": 974907201,
+    "app": {
+      "name": "PiliPlus",
+      "bundleIdentifier": "com.lemontea.piliplus",
+      "developerName": "lemonteaau",
+      "subtitle": "最新版本：2.2.2-pre3-fork.6017",
+      "localizedDescription": "来自 https://github.com/lemonteaau/PiliPlus 的 IPA。安装前请核实项目来源和签名。",
+      "iconURL": "https://raw.githubusercontent.com/lemonteaau/PiliPlus/main/assets/images/logo/logo.png",
+      "versions": [
+        {
+          "version": "2.2.2",
+          "buildVersion": "6017",
+          "date": "2026-12-30",
+          "localizedDescription": "GitHub 发布版本：2.2.2-pre3-fork.6017\n\n## 本版修改\n\n本版没有自己的修改，只同步了上游代码。\n\n## 上游 2.2.2-pre3 更新内容\n\n修复直播间点赞 [#3857](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3857)\n修复 [#3831](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3831) [#3842](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3842) [#3847](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3847)\n修复重载评论时回顶 [#3867](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3867)\n修复 bug [#3879](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3879)（qianyouwu）\n修复`粗体`跟随自定义字体粗细 [#3805](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3805)\n修复 DLNA, test [#3822](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3822)（qwe795138426）\n修复 iOS 27 滑动卡顿 [#3886](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3886)（yddxyi）\n修复下载文件写入方式 [#3827](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3827)（huocai250）\n修复动态加载检查 offset [#3828](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3828)（huocai250）\n修复登录输入时错误隐藏输入法 [#3869](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3869)（xiaquwan1001）\n修复图片大图链接，支持关闭查看大图时显示加载进度条 [#3868](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3868)\n修复 WBI key [#3826](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3826)（huocai250） [#3889](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3889)（MiohalationM）\n修复空检查 [#3875](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3875)（MiohalationM） [#3891](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3891)（xiaquwan1001）\n修复返回上一个视频后，晚到的播放地址不再替换当前视频 [#3830](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3830)（ShionjiArt）\n\n桌面端隐藏标题栏时支持拖拽窗口 [#3367](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3367)\n增加 AppStream metainfo 文件 [#3834](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3834)（guoyunhe）\n番剧复制链接时可选是否带播放进度 [#3862](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3862)（mmy-001）\n本地黑名单UID框支持换行符分隔导入多条UID [#3839](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3839)（AoiAihana）\n搜索放开结束时间可选范围，自动重置未改动起始时间 [#3860](https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3860)（Alann454）\n\n---\n\n本次构建：安卓 APK、Windows、macOS、Linux、未签名 iOS IPA\n\n[上游提交](https://github.com/bggRGjQaUbCoE/PiliPlus/commit/948adfe5bddb566b1e4c3edebd8ae926882aa534) · [上游发布页](https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.2-pre3) · [本版源码](https://github.com/lemonteaau/PiliPlus/commit/2af7a8150a694eec95271c9639816416622aa7b3)\n\n其中未签名 iOS IPA 是在本机打包后上传的。\n",
+          "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.2-pre3-fork.6017/PiliPlus-custom-ios-unsigned.ipa",
+          "size": 25500885,
+          "minOSVersion": "15.0",
+          "marketingVersion": "2.2.2-pre3-fork.6017"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "App需要您的同意,才能访问媒体资料库",
+          "NSCameraUsageDescription": "App需要您的同意,才能访问相册",
+          "NSLocalNetworkUsageDescription": "需要访问本地网络以发现和连接 DLNA 投屏设备",
+          "NSPhotoLibraryUsageDescription": "请允许APP保存图片到相册"
+        }
+      }
+    }
+  },
   "jiangtian616/JHenTai": {
     "asset_id": 944581345,
     "app": {
